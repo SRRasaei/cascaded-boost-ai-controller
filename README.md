@@ -25,7 +25,7 @@ AI-controlled two-stage cascaded boost converter for high-voltage applications u
 | Component | Specification |
 |-----------|---------------|
 | MCU | STM32G431RB (170 MHz, FPU) |
-| PWM Frequency | ~3 kHz (configurable to 30 kHz) |
+| PWM Frequency | 30 kHz |
 | ADC | 12-bit with oversampling (200Hz) |
 | Display | 3.5" TFT, ILI9488, 320x480, SPI |
 | Current Sensor | ACS712-20A |
