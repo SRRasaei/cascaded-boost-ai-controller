@@ -1,0 +1,48 @@
+# Keil MDK-ARM
+*.axf
+*.crf
+*.d
+*.o
+*.hex
+*.htm
+*.lnp
+*.lst
+*.map
+*.dep
+*.scvd
+*.uvguix*
+*.uvoptx
+*.uvprojx
+Debug/
+Listings/
+Objects/
+JLinkLog.txt
+*.bak
+*.backup
+
+# STM32CubeMX
+*.ioc.bak
+*.orig
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Personal
+*.user
+*.log
